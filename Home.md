@@ -1,6 +1,6 @@
 Welcome to the -C-
 
-[네이버](www.naver.com)
+[네이버](https://m.naver.com/)
 
 ***
 ## 연습 제목 1
