@@ -1,6 +1,7 @@
 Welcome to the -C-
 
 [네이버](https://m.naver.com/)
+* [[C언어 주요 문법 정리]]
 
 ***
 ## 연습 제목 1
